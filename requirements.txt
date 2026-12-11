@@ -1,0 +1,6 @@
+scikit-learn
+numpy
+fastapi #used to create API calls
+uvicorn #used to run the FastAPI server
+pandas
+

@@ -1,0 +1,13 @@
+> git init
+        > git config --global user.name "toolsknowledge"
+        > git config --global user.email "samba.pendela@gmail.com"
+        > git branch --show-current
+                // main
+
+                //master
+        > git branch -M main (create the branch)
+
+        > git add .
+        > git commit -m "appln ready1.0"
+        > git remote add origin https://github.com/toolsknowledge/linear-regression-project.git
+        > git push -u origin main
